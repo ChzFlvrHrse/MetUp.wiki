@@ -1,9 +1,5 @@
 # Meetup Clone
 
-## Database Schema Design
-
-![meetup-database-schema](./schema/meetup_dbdiagram.png)
-
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
