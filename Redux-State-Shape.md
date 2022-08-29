@@ -1,7 +1,7 @@
 ```
 store = {
  events: {
-    Events: {
+    Events: { //This array will have multiple objects
       Group: {
          city,
          id,
@@ -30,8 +30,7 @@ store = {
   }
  },
  groups: {
-    entries: [ 
-               {
+    entries: [{ //This array will have multiple objects
        Images: [
           groupId,
           id,
@@ -46,8 +45,7 @@ store = {
        private,
        state,
        type
-    }
-  ]
+    }]
  },
  session: {
     user: {
