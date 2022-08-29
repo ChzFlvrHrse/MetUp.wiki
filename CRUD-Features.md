@@ -1,4 +1,4 @@
-# Functioning Features
+# Features
 
 ## Log In
   - Users can sign up, log in, and log out
