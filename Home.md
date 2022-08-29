@@ -45,7 +45,7 @@
 ### Database Schema
   ![meetup_dbdiagram](https://user-images.githubusercontent.com/87671074/187113115-6eb9a70c-afce-4f68-8972-71cbae96a505.png)
 
-## Run On Local Machine
+## Run Locally
   - Clone/download the repo
   
   - Open two terminals, in one <code>cd</code> into the backend and the other <code>cd</code> into the frontend
